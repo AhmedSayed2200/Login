@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./css/all.min.css" />
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <title>Login</title>
+  </head>
+  <body>
+    <div class="box p-5 text-center w-50 mx-auto my-5">
+      <h1>Smart Login System</h1>
+      <form id="loginForm" class="d-flex flex-column">
+        <input
+          type="email"
+          id="loginEmail"
+          class="form-control p-1 bg-transparent my-2 text-white rounded-2"
+          placeholder="Enter your Email"
+        />
+        <input
+          type="password"
+          class="form-control p-1 bg-transparent my-2 text-white rounded-2"
+          id="loginPassword"
+          placeholder="Enter your password"
+        />
+        <p id="signin" class="d-none alert alert-danger p-2 my-1">
+          invalid email or password
+        </p>
+        <button class="p-2 my-3 btn btn-outline-info">Login</button>
+        <p class="text-white">
+          Don’t have an account?
+          <a class="text-white" href="./signup.html">Sign Up</a>
+        </p>
+      </form>
+    </div>
+  </body>
+  <script src="./js/bootstrap.bundle.min.js"></script>
+  <script src="./js/main.js"></script>
+</html>

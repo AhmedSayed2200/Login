@@ -1,0 +1,30 @@
+:root {
+  --main-color: #24353f;
+  --second-color: #17a2b8;
+}
+body {
+  background-color: var(--main-color);
+}
+h1 {
+  color: var(--second-color);
+}
+input:focus,
+textarea:focus {
+  border: 2px solid #86b7fe !important ;
+  outline: transparent !important;
+}
+input::placeholder,
+textarea::placeholder {
+  color: rgb(182, 182, 182) !important;
+}
+input {
+  border: 2px solid gray;
+  outline: transparent;
+}
+.box {
+  box-shadow: -5px 2px 54px -9px rgba(0, 0, 0, 1);
+}
+input.is-invalid:focus,
+input.is-valid:focus {
+  border: 2px solid transparent !important ;
+}

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./css/all.min.css" />
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <title>Login</title>
+  </head>
+  <body>
+    <div class="box p-5 text-center w-50 mx-auto my-5">
+      <h1>Smart Login System</h1>
+      <form id="btnForm" class="d-flex flex-column">
+        <input
+          type="text"
+          id="inputName"
+          class="form-control p-1 bg-transparent my-2 text-white rounded-2"
+          placeholder="Enter your Name"
+        />
+        <p class="alert alert-danger my-2 d-none">
+          At least three characters , just First character can be Capital
+        </p>
+
+        <input
+          type="email"
+          id="signUPEmail"
+          class="form-control p-1 bg-transparent my-2 text-white rounded-2"
+          placeholder="Enter your Email"
+        />
+        <p id="emailExist" class="d-none alert alert-danger p-2 my-1">
+          This Email is aready exist
+        </p>
+        <p class="d-none alert alert-danger p-2 my-1">
+          Must be a valid email format (e.g., name@example.com).
+        </p>
+
+        <input
+          type="password"
+          class="form-control p-1 bg-transparent my-2 text-white rounded-2"
+          id="signUPPassword"
+          placeholder="Enter your password"
+        />
+        <p class="alert alert-danger my-2 d-none">
+          At least 8 characters, including uppercase, lowercase, a number, and a
+          special character.
+        </p>
+        <button class="p-2 my-3 btn btn-outline-info">Sign UP</button>
+        <p class="text-white">
+          You have an account?
+          <a class="text-white" href="./index.html">Sign In</a>
+        </p>
+      </form>
+    </div>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/main.js"></script>
+  </body>
+</html>
